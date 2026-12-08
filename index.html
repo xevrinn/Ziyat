@@ -248,7 +248,7 @@ footer{border-top:1px solid var(--line); padding:36px 0; text-align:center; colo
 <script>
 /* =========================================================================
    ZIYAT — образовательная платформа-хаб для школьников Казахстана
-   Future Minds Hackathon 2026 · Трек Social Impact
+   simpatik
    Единый статический HTML/JS файл. Данные хранятся в localStorage браузера
    (при первом деплое/открытии файла напрямую в браузере — всё сохраняется
    между визитами; в предпросмотре внутри чата Claude хранилище может быть
@@ -599,7 +599,7 @@ function topbarHTML(u){
 function footerHTML(){
  return `<footer><div class="container">
  <p><b>Ziyat</b> — платформа возможностей и персонализированного обучения для школьников Казахстана.</p>
- <p style="margin-top:6px">Проект команды Future Minds Hub · Future Minds Hackathon 2026 · трек Social Impact</p>
+ <p style="margin-top:6px">simpatik</p>
  </div></footer>`;
 }
 
@@ -1031,7 +1031,7 @@ function certificateView(u,cid){
    <p style="color:var(--ink-soft)">успешно завершил(а) курс</p>
    <h2 style="font-size:1.5rem">«${c.title}»</h2>
    <p style="color:var(--ink-soft);margin-top:10px">Дата: ${fmtDate(todayISO())}</p>
-   <div class="sig"><span>Платформа Ziyat</span><span>Future Minds Hub</span></div>
+   <div class="sig"><span>Платформа Ziyat</span><span>simpatik</span></div>
   </div>
   <div style="text-align:center;margin-top:20px"><button class="btn btn-primary btn-sm" onclick="window.print()">🖨 Распечатать / сохранить PDF</button></div>
  </div>`;
